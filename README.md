@@ -10,6 +10,14 @@ https://jcnvygyv4j0s.feishu.cn/docx/HQMUdHm4TowXSQx7fAjcACpVnYc
 
 考试日程一人一份，需要按教程 Fork 本仓库并填入自己的学号和密码。
 
+## 订阅地址
+
+部署完成后，在手机日历中添加日历订阅，地址格式如下（把 `<你的GitHub用户名>` 换成自己的用户名）：
+
+```
+https://<你的GitHub用户名>.github.io/personal-examine/考试.ics
+```
+
 ## 反馈
 
 邮箱：flashchord@163.com
